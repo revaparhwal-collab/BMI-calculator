@@ -19,3 +19,5 @@ Technologies Used
 
 How to Run
 1. Clone this repository:
+2. Compile the program:
+3. Run the program:
